@@ -1,0 +1,29 @@
+# Core Framework
+pathway>=0.9.0
+
+# Kafka
+kafka-python>=2.0.2
+confluent-kafka>=2.3.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development
+black>=23.12.0
+flake8>=7.0.0
+
+#ML models
+lightgbm>=3.3.2
+river>=0.14.0
+
+clickhouse-driver>=0.2.6
+pandas>=2.0.3
+numpy>=1.24.3
+
+# LLM & NLP
+llama-cpp-python>=0.2.20
+pydantic>=2.0.0

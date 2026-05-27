@@ -1,0 +1,26 @@
+# Output files
+transaction_stream.jsonl
+fraud_report.csv
+fraud_transactions.csv
+user_profiles_windowed.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
