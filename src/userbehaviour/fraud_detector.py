@@ -192,7 +192,7 @@ def process_transaction(txn):
                 # 5. Save deviations to fraud_report.json
                 # Save each deviation
                 for deviation in deviations:
-                    self.append_to_json(FRAUD_REPORT_FILE, deviation)
+                    _append_to_json(FRAUD_REPORT_FILE, deviation)
 
                 print(f"📊 Deviations saved: {len(deviations)}")
 
